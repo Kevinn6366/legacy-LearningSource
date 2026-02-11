@@ -1,0 +1,21 @@
+System.out.println(e);  打印异常信息
+
+input = input.trim();  去除首尾的空格
+ 
+String substr=new String(id1,i+1,id.length()-(i+1));    //子串获取构造函数
+
+nextnum=Float.parseFloat(substr);    子串转float型的数据
+
+println会导致换行，保持原样输出用print
+
+java io包括字节流与字符流，字符流有FileReader/FileWriter，字节流有InputStream与OutputStream
+声明形式都是如 FileReader fr=new FileReader("in.json");
+当然还有FIle类的io
+
+char cha2[]=new char[100];       java声明数组的方式，别和cpp搞混了
+
+
+字符数组子串转string不可用  String cha=cha2.tostring;
+正确方法：String cha=new String(cha,start,end);
+
+回文判断双指针不可嵌套循环（错误写法
